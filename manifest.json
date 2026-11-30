@@ -1,16 +1,16 @@
 {
   "app": {
-    "version": "1145.28",
-    "url": "app-1145.28.zip",
-    "size": 643675,
-    "sha256": "38cc019aec931a1b6e02b199876fea75234ff458429b05147d5cd8a57f1b7509"
+    "version": "1145.29",
+    "url": "app-1145.29.zip",
+    "size": 647375,
+    "sha256": "ad1fffaddb57c0baf710be6c8a5bf669a54b46d22ca425f4f902ac0fc914cb48"
   },
-  "notes": "移除试炼之地卡片",
-  "built_at": "2026-11-30 04:15:51",
+  "notes": "更新弹窗只显示版本号",
+  "built_at": "2026-11-30 10:36:29",
   "db": {
     "url": "jx3.db",
     "size": 7913472,
-    "sha256": "1ca3fb7fad4b120e9791cdfdd2dbf02bc41db3c4e4057184dbe1d22306039507",
-    "built_at": "2026-11-30"
+    "sha256": "aff2588fc28cde539cfa10639e5bc432f5397009327cb3bd4c7713eebc9a09fb",
+    "built_at": "2026-11-29"
   }
 }
