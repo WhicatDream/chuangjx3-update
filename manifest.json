@@ -1,10 +1,10 @@
 {
   "app": {
-    "version": "1145.52",
-    "url": "app-1145.52.zip",
-    "size": 114881,
-    "sha256": "6b39301bc6da59d0a7dc487f23a404e2c30e0002aa1412239f540b0ab27fb6a3"
+    "version": "1145.56",
+    "url": "app-1145.56.zip",
+    "size": 116120,
+    "sha256": "59d38e4dcceb952f56c38e6aef73318489e32cc9fa30f9f78bf54a245d43ae17"
   },
-  "notes": "成就页默认推荐",
-  "built_at": "2026-11-30 16:52:51"
+  "notes": "自动检测新版本亮红点",
+  "built_at": "2026-11-30 17:42:34"
 }
