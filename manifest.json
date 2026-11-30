@@ -1,10 +1,10 @@
 {
   "app": {
-    "version": "1145.73",
-    "url": "app-1145.73.zip",
-    "size": 127396,
-    "sha256": "458c1db61fdc7aa2ee84cabaaaa33736c8cea615fbdedfb05011043cb8dedca5"
+    "version": "1145.74",
+    "url": "app-1145.74.zip",
+    "size": 127513,
+    "sha256": "7dc8345de40c6848734133e2a99c6eb51e37997c88453627d61962b4e9c8db5f"
   },
-  "notes": "核对窗口与场次对齐",
-  "built_at": "2026-12-01 02:46:31"
+  "notes": "结算数据校验",
+  "built_at": "2026-12-01 03:05:12"
 }
