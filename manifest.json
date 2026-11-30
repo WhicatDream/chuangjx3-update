@@ -1,10 +1,10 @@
 {
   "app": {
-    "version": "1145.68",
-    "url": "app-1145.68.zip",
-    "size": 125675,
-    "sha256": "d81dfa7fe2e588daa934ff3324e7deef937a6e34e142c2cafeb7c2a52f8d0457"
+    "version": "1145.69",
+    "url": "app-1145.69.zip",
+    "size": 125914,
+    "sha256": "7e00a1a7fbb6ea42320199eedbabb109c633c3788fee4fce43084c0a4a531275"
   },
-  "notes": "金团按场拆分+邮件收入排除",
-  "built_at": "2026-12-01 01:12:05"
+  "notes": "拆分/去重/工资阈值/隐藏拍品总价",
+  "built_at": "2026-12-01 01:32:16"
 }
